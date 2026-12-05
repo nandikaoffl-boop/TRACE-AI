@@ -1,0 +1,20 @@
+# Node dependencies
+**/node_modules/
+
+# Python virtual environments
+**/venv/
+**/.venv/
+
+# Generated build files
+**/dist/
+
+# Python cache
+**/__pycache__/
+**/*.pyc
+
+# ZIP files
+*.zip
+*.zip.zip
+
+# Logs
+*.log
